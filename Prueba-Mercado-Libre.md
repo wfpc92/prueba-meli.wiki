@@ -1,5 +1,3 @@
-# Prueba Mercado Libre
-
 Wiki con la documentación de arquitectura de la prueba para Mercadolibre, desarrollador backend.
 
 # Introducción y metas
