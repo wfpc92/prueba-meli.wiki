@@ -191,7 +191,3 @@ El reporte de deuda técnica basado en las métricas de calidad de código se pu
 # Glosario
 
 Glosario
-
-# Contribución
-
-Wilian Pantoja
